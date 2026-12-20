@@ -1,0 +1,10 @@
+{
+  "name": "isotonnetz-repository",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/check.mjs",
+    "build:demo": "node demo/build.mjs",
+    "serve": "python3 -m http.server 4317 --bind 127.0.0.1"
+  }
+}

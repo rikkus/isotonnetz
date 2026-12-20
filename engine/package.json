@@ -1,0 +1,18 @@
+{
+  "name": "isotonnetz",
+  "version": "0.1.0",
+  "description": "A movement-driven generative music engine based on the Tonnetz lattice",
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "*.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rikkus/isotonnetz.git",
+    "directory": "engine"
+  }
+}
